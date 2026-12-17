@@ -1,7 +1,9 @@
 import { useEffect, useRef, useState } from "react";
 import L from "leaflet";
 
-const API_URL = import.meta.env.VITE_API_URL || "http://127.0.0.1:8000";
+const API_URL =
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? "" : "http://127.0.0.1:8000");
 const RISK_COLORS = ["#22c55e", "#eab308", "#f97316", "#dc2626", "#581c87"];
 const RISK_LABELS = ["Low", "Moderate", "High", "Severe", "No Travel"];
 const ROUTE_COLORS = ["#2563eb", "#f97316", "#9333ea"];
